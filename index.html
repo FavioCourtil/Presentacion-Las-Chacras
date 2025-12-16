@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Las Chacras - Documentación BIM</title>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+        }
+        /* Fondo técnico tipo Blueprint */
+        .bg-tech-grid {
+            background-image: 
+                linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        
+        /* Efecto Glassmorphism para las tarjetas */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: #C5A059; /* Dorado técnico */
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+        }
+
+        .section-title {
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: #888;
+            font-size: 0.75rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .section-title::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: rgba(255,255,255,0.1);
+        }
+
+        /* Animación suave de entrada */
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .delay-1 { animation-delay: 0.1s; }
+        .delay-2 { animation-delay: 0.2s; }
+        .delay-3 { animation-delay: 0.3s; }
+    </style>
+</head>
+<body class="min-h-screen bg-tech-grid flex flex-col items-center justify-center p-4">
+
+    <!-- Contenedor Principal (Simula el ratio del celular) -->
+    <div class="w-full max-w-md relative z-10 space-y-8">
+
+        <!-- Header -->
+        <header class="text-center space-y-2 fade-in-up">
+            <div class="inline-flex items-center justify-center w-12 h-12 rounded-full border border-gray-600 bg-gray-900 mb-4">
+                <!-- Icono representativo de edificio/arquitectura -->
+                <i data-lucide="building-2" class="text-white w-6 h-6"></i>
+            </div>
+            <h1 class="text-3xl font-bold tracking-widest text-white">LAS CHACRAS</h1>
+            <p class="text-sm text-gray-400 font-light tracking-wide">OFICINA TÉCNICA | REPORTE EJECUTIVO</p>
+            <div class="w-16 h-1 bg-[#C5A059] mx-auto mt-4 rounded-full"></div>
+        </header>
+
+        <!-- Bloque 1: Cómputo -->
+        <div class="fade-in-up delay-1">
+            <div class="section-title">
+                <i data-lucide="calculator" class="w-4 h-4 text-[#C5A059]"></i>
+                <span>Cómputo Interactivo</span>
+            </div>
+            
+            <div class="space-y-3">
+                <!-- *** REEMPLAZA ESTA URL CON TU LINK REAL DE CÓMPUTO 1 (Google Sheets, etc.) *** -->
+                <a href="https://app.powerbi.com/view?r=eyJrIjoiMWRkYjk5N2EtMGIwNS00MmIwLThlNWUtYzAyZGVjMmIxY2VjIiwidCI6IjI2MWYyOGVmLWZlNmYtNGZmMi1hMzY4LTU1YTVmZjRhYmYwOCIsImMiOjR9&pageName=84310bf39cb03aa013c8" target="_blank" class="glass-card block p-4 rounded-xl flex items-center justify-between group no-underline">
+                    <div class="flex items-center gap-4">
+                        <div class="w-8 h-8 rounded bg-white/10 flex items-center justify-center text-xs font-bold text-[#C5A059]">01</div>
+                        <div>
+                            <h3 class="font-semibold text-white group-hover:text-[#C5A059] transition-colors">Tipología 1</h3>
+                            <p class="text-xs text-gray-500">Spreadsheet + Gráficos</p>
+                        </div>
+                    </div>
+                    <i data-lucide="chevron-right" class="text-gray-600 group-hover:text-white transition-colors"></i>
+                </a>
+
+                <!-- *** REEMPLAZA ESTA URL CON TU LINK REAL DE CÓMPUTO 2 (Google Sheets, etc.) *** -->
+                <a href="https://app.powerbi.com/view?r=eyJrIjoiMWRkYjk5N2EtMGIwNS00MmIwLThlNWUtYzAyZGVjMmIxY2VjIiwidCI6IjI2MWYyOGVmLWZlNmYtNGZmMi1hMzY4LTU1YTVmZjRhYmYwOCIsImMiOjR9&pageName=40cc62b9ba470e445254" target="_blank" class="glass-card block p-4 rounded-xl flex items-center justify-between group no-underline">
+                    <div class="flex items-center gap-4">
+                        <div class="w-8 h-8 rounded bg-white/10 flex items-center justify-center text-xs font-bold text-[#C5A059]">02</div>
+                        <div>
+                            <h3 class="font-semibold text-white group-hover:text-[#C5A059] transition-colors">Tipología 2</h3>
+                            <p class="text-xs text-gray-500">Spreadsheet + Gráficos</p>
+                        </div>
+                    </div>
+                    <i data-lucide="chevron-right" class="text-gray-600 group-hover:text-white transition-colors"></i>
+                </a>
+
+                <!-- *** REEMPLAZA ESTA URL CON TU LINK REAL DE CÓMPUTO 3 (Google Sheets, etc.) *** -->
+                <a href="https://app.powerbi.com/view?r=eyJrIjoiMWRkYjk5N2EtMGIwNS00MmIwLThlNWUtYzAyZGVjMmIxY2VjIiwidCI6IjI2MWYyOGVmLWZlNmYtNGZmMi1hMzY4LTU1YTVmZjRhYmYwOCIsImMiOjR9&pageName=6bed3bb35f5bdd2d4bb3" target="_blank" class="glass-card block p-4 rounded-xl flex items-center justify-between group no-underline">
+                    <div class="flex items-center gap-4">
+                        <div class="w-8 h-8 rounded bg-white/10 flex items-center justify-center text-xs font-bold text-[#C5A059]">03</div>
+                        <div>
+                            <h3 class="font-semibold text-white group-hover:text-[#C5A059] transition-colors">Tipología 3</h3>
+                            <p class="text-xs text-gray-500">Spreadsheet + Gráficos</p>
+                        </div>
+                    </div>
+                    <i data-lucide="chevron-right" class="text-gray-600 group-hover:text-white transition-colors"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Bloque 2: Modelado -->
+        <div class="fade-in-up delay-2">
+            <div class="section-title mt-8">
+                <i data-lucide="box" class="w-4 h-4 text-[#00A8E8]"></i>
+                <span>Visualización BIM</span>
+            </div>
+
+            <div class="grid grid-cols-3 gap-3">
+                <!-- *** REEMPLAZA ESTA URL CON TU LINK REAL DE MODELO BIM 1 (BIM Viewer, A360, etc.) *** -->
+                <a href="https://app.speckle.systems/projects/ba88545b19/models/29eea98a96" target="_blank" class="glass-card p-4 rounded-xl flex flex-col items-center justify-center gap-2 group text-center aspect-square">
+                    <i data-lucide="cuboid" class="text-gray-400 group-hover:text-[#00A8E8] transition-colors"></i>
+                    <span class="text-xs font-medium">TIPO 1</span>
+                </a>
+                
+                <!-- *** REEMPLAZA ESTA URL CON TU LINK REAL DE MODELO BIM 2 (BIM Viewer, A360, etc.) *** -->
+                <a href="https://app.speckle.systems/projects/ba88545b19/models/7b20a18095" target="_blank" class="glass-card p-4 rounded-xl flex flex-col items-center justify-center gap-2 group text-center aspect-square">
+                    <i data-lucide="cuboid" class="text-gray-400 group-hover:text-[#00A8E8] transition-colors"></i>
+                    <span class="text-xs font-medium">TIPO 2</span>
+                </a>
+
+                <!-- *** REEMPLAZA ESTA URL CON TU LINK REAL DE MODELO BIM 3 (BIM Viewer, A360, etc.) *** -->
+                <a href="https://app.speckle.systems/projects/ba88545b19/models/4d84fc6b77" target="_blank" class="glass-card p-4 rounded-xl flex flex-col items-center justify-center gap-2 group text-center aspect-square">
+                    <i data-lucide="cuboid" class="text-gray-400 group-hover:text-[#00A8E8] transition-colors"></i>
+                    <span class="text-xs font-medium">TIPO 3</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-center mt-12 fade-in-up delay-3">
+            <p class="text-[10px] text-gray-600 uppercase tracking-widest">
+                Arq. Oficina Técnica &copy; 2025
+            </p>
+            <div class="flex justify-center gap-4 mt-2">
+                 <button class="text-gray-500 hover:text-white"><i data-lucide="mail" class="w-4 h-4"></i></button>
+                 <button class="text-gray-500 hover:text-green-500"><i data-lucide="phone" class="w-4 h-4"></i></button>
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
